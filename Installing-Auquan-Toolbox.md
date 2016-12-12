@@ -10,6 +10,7 @@ Download the Auquan toolbox and datasets from [here](https://github.com/Auquan/a
 Run the sample trading trading strategy that you downloaded with the toolbox as
 `python sampleStrategy.py`
 This will run the strategy defined in the function `trading_strategy` over the historical data and display the overall PnL and other metrics for your trading strategy.
+If it fails because of missing dependencies, install the required python dependencies and try again.
 
 ### Questions?
 If you have any questions, reach us at [info@auquan.com](mailto:info@auquan.com)
